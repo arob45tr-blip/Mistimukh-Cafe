@@ -10,6 +10,7 @@ body {
     font-family: "Hind Siliguri", sans-serif;
   font-weight: 300;
   font-style: normal;
+  background-color: #FFF8F5;
    
 
 }
@@ -39,7 +40,7 @@ body {
     justify-content: space-between;
     align-items: center;
     margin-bottom: 18px;
-    border-bottom: 2px solid #FFF8F5;
+    border-bottom: 2px solid #FFE8DC;
     padding: 20px 0;
 }
 
@@ -81,7 +82,7 @@ body {
 .btn {
 
     border: none;
-    padding: 10px 20px;
+    padding: 8px 20px;
     background-color: #FD6E0A;
     border-radius: 10px;
     color:#FFFFFF;
@@ -98,6 +99,7 @@ body {
     display: flex;
     justify-content: center;
     align-items: center;
+    margin-top: 79px;
 }
 
 .banner-container {
@@ -110,6 +112,7 @@ body {
 
 .banner-container div{
     width: 50%;
+    border-bottom: 1px solid #FFF8F5;
 }
 
 
@@ -167,8 +170,100 @@ body {
     background-repeat: no-repeat;
     background-position: left center,  right bottom;
     height: 100vh;
-    background-size: 100px, 800px;
+    background-size: 150px, 1100px;
 }
+
+
+/* box container style  */
+
+.box-cotnten {
+
+    border: 1px solid #FFE8DC;
+  background-color: white;
+    padding: 60px;
+    border-radius: 6px;
+
+}
+
+
+.box-head{
+
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.box-container {
+   
+    display: flex;
+    gap: 80px;
+}
+
+
+.box-banner{
+
+    max-width: 60%;
+   
+   
+}
+
+.box-menu {
+  align-items: center;
+    display: flex;
+    gap: 10px;
+    background-color: #FFF8F5;
+    background-origin: 1px solid #eeb18f;
+    padding: 18px;
+    border-radius: 8px;
+    width: 401px;
+}
+
+.logo-box {
+
+    border: 1px solid #FFE8DC;
+    background-color: #FFE8DC;
+    padding: 12px;
+    border-radius: 360px;
+    
+}
+
+
+.all-container {
+
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+
+}
+
+
+.box-banner h2 {
+
+    font-size: 30px;
+    margin-bottom: 18px;
+
+}
+
+.box-banner p {
+
+    color: #666666;
+    font-size: 17px;
+    margin-bottom: 15px;
+    
+}
+
+
+.box{
+    color: #666666;
+    font-size: 14px;
+}
+
+
+
+
+
+
+
+
 
 /* responsive media  */
 
@@ -200,7 +295,7 @@ body {
 .navbar {
 
     display: flex;
-    justify-content: space-between;
+    /* justify-content: center; */
     align-items: center;
     /* margin-bottom: 18px; */
     border-bottom: 2px solid #FFF8F5;
@@ -231,7 +326,7 @@ body {
    font-size: 11px;
    font-weight: bold;
    /* text-align: center; */
-
+align-items: center;
   
 
 
@@ -272,7 +367,7 @@ body {
 
 
 .banner{
-    /* height: calc(100vh - 80px); */
+    height: calc(0);
     display: flex;
    
     /* justify-content: center;
@@ -372,3 +467,97 @@ body {
 }
 
 }
+
+/* box container style  */
+
+.box-cotnten {
+
+    border: 1px solid #FFE8DC;
+  background-color: white;
+    padding: 20px;
+    padding-left: 20px;
+    border-radius: 6px;
+
+}
+
+
+.box-head{
+
+    text-align: center;
+    margin-bottom: 20px;
+    margin-top: 10px;
+}
+
+.box-head h1{
+     font-size: 22px;
+}
+
+.box-container {
+   
+    display: flex;
+    flex-direction: column;
+    
+    gap: 50px;
+}
+
+
+.box-banner{
+
+    max-width: 100%;
+   
+   
+}
+
+.box-menu {
+  align-items: center;
+    display: flex;
+    gap: 10px;
+    background-color: #FFF8F5;
+    background-origin: 1px solid #eeb18f;
+    padding: 10px;
+    border-radius: 8px;
+    width: 251px;
+  
+}
+
+.logo-box {
+
+    border: 1px solid #FFE8DC;
+    background-color: #FFE8DC;
+    padding: 10px;
+    border-radius: 360px;
+    
+}
+
+
+.all-container {
+
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: center;
+
+}
+
+
+.box-banner h2 {
+
+    font-size: 14px;
+    margin-bottom: 18px;
+
+}
+
+.box-banner p {
+
+    color: #666666;
+    font-size: 12px;
+    margin-bottom: 15px;
+    
+}
+
+
+.box{
+    color: #666666;
+    font-size: 10px;
+}
+

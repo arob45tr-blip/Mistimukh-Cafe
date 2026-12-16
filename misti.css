@@ -226,9 +226,9 @@ body {
 .nav-menu ul {
      display: flex;
    justify-content: center;
-   gap: 20px;
+   gap: 5px;
    list-style: none;
-   font-size: 12px;
+   font-size: 10px;
    font-weight: bold;
    /* text-align: center; */
 
@@ -259,9 +259,9 @@ body {
 .btn {
 
     border: none;
-    padding: 10px 20px;
+    padding: 8px 10px;
     background-color: #FD6E0A;
-    border-radius: 10px;
+    border-radius: 7px;
     color:#FFFFFF;
 
 
@@ -296,30 +296,30 @@ body {
 
 .banner-content h3 {
 
-    font-size: 15px;
+    font-size: 12px;
     color: #FD6E0A;
     font-weight: bold;
     line-height: 18px;
-    margin-bottom: 20px;
+    margin-bottom: 10px;
 
 
 }
 
 .banner-content h1 {
 
-    font-size: 39px;
+    font-size: 30px;
     font-weight: bold;
-    line-height: 50px;
-    margin-bottom: 9px;
+    line-height: 40px;
+    margin-bottom: 7px;
 }
 
 .banner-content p {
 
-    font-size: 14px;
+    font-size: 13px;
     color: #666666;
     margin-bottom: 13px;
     text-align: justify;
-    margin-bottom: 10px;
+    margin-bottom: px;
 
 }
 
@@ -335,9 +335,9 @@ body {
 
 .outbtn {
 
-     border: 2px solid #FD6E0A;
+     border: 1px solid #FD6E0A;
     padding: 7px 15px;
-    background-color: #FFFFFF;
+    /* background-color: #FFFFFF; */
     border-radius: 8px;
     color:#FD6E0A;
     font-weight: bold;
@@ -368,7 +368,7 @@ body {
     background-repeat: no-repeat;
     background-position: left center,  right bottom;
     height: 100vh;
-    background-size: 50px, 1100px;
+    background-size: 50px, 800px;
 }
 
 }

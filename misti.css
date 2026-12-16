@@ -166,7 +166,7 @@ body {
     background: url(./images/mistimukh-vertical.png), url(./images/header_bg.png); 
     background-repeat: no-repeat;
     background-position: left center,  right bottom;
-    /* height: 100vh; */
+    height: 100vh;
     background-size: 100px, 800px;
 }
 

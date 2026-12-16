@@ -1,0 +1,374 @@
+
+* {
+    margin: 0;
+    padding: 0 auto;
+    box-sizing: border-box;
+}
+
+body {
+
+    font-family: "Hind Siliguri", sans-serif;
+  font-weight: 300;
+  font-style: normal;
+   
+
+}
+
+
+/* all body with */
+
+.container {
+
+    max-width: 90%;
+
+    width: 1240px;
+    margin: 0 auto;
+}
+
+/* orange color */
+
+.orange {
+
+   color: #FD6E0A;
+}
+
+
+.navbar {
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 18px;
+    border-bottom: 2px solid #FFF8F5;
+    padding: 20px 0;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+}
+
+.nav-menu ul {
+     display: flex;
+   justify-content: center;
+   gap: 35px;
+   list-style: none;
+   font-size: 16px;
+   font-weight: 600;
+
+  
+
+
+}
+
+.fa-mug-hot {
+    font-size: 30px;
+    margin-bottom: 15px;
+
+
+}
+.nav-menu ul li a {
+
+     color: #666666;
+    text-decoration: none;
+
+}
+
+/* BTN BOX REED */
+
+.btn {
+
+    border: none;
+    padding: 10px 20px;
+    background-color: #FD6E0A;
+    border-radius: 10px;
+    color:#FFFFFF;
+
+
+}
+
+
+/* banner-body = container */
+
+
+.banner{
+    height: calc(100vh - 80px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.banner-container {
+   display: flex;
+   align-items: center;
+
+   
+}
+
+
+.banner-container div{
+    width: 50%;
+}
+
+
+
+.banner-content h3 {
+
+    font-size: 19px;
+    color: #FD6E0A;
+    font-weight: bold;
+    line-height: 30px;
+    margin-bottom: 13px;
+
+
+}
+
+.banner-content h1 {
+
+    font-size: 52px;
+    font-weight: bold;
+    line-height: 65px;
+    margin-bottom: 13px;
+}
+
+.banner-content p {
+
+    font-size: 18px;
+    color: #666666;
+    margin-bottom: 13px;
+}
+
+
+.banner-button {
+
+    display: flex;
+    gap: 10px;
+}
+
+/* outline button  */
+
+.outbtn {
+
+     border: 2px solid #FD6E0A;
+    padding: 8px 20px;
+    background-color: #FFFFFF;
+    border-radius: 8px;
+    color:#FD6E0A;
+    font-weight: bold;
+
+
+}
+
+
+.header-container {
+    background: url(./images/mistimukh-vertical.png), url(./images/header_bg.png); 
+    background-repeat: no-repeat;
+    background-position: left center,  right bottom;
+    height: 100vh;
+    background-size: 100px, 800px;
+}
+
+/* responsive media  */
+
+@media screen and (max-width: 480px) { 
+
+
+
+
+
+
+/* all body with */
+
+.container {
+
+    max-width: 90%;
+
+    width: 480px;
+   
+}
+
+/* orange color */
+
+.orange {
+
+   color: #FD6E0A;
+}
+
+
+.navbar {
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    /* margin-bottom: 18px; */
+    border-bottom: 2px solid #FFF8F5;
+    /* padding: 20px 0; */
+     flex-direction: column;
+}
+
+
+.logo h1 {
+
+    font-size: 25px;
+
+
+}
+.logo {
+    display: flex;
+    align-items: center;
+   
+    gap: 12px;
+
+}
+
+.nav-menu ul {
+     display: flex;
+   justify-content: center;
+   gap: 20px;
+   list-style: none;
+   font-size: 12px;
+   font-weight: bold;
+   /* text-align: center; */
+
+  
+
+
+}
+
+.fa-mug-hot {
+    font-size: 30px;
+    margin-bottom: 15px;
+
+
+}
+.nav-menu ul li a {
+
+     color: #666666;
+    text-decoration: none;
+
+}
+
+.nav-btn{
+    display: none;
+}
+
+/* BTN BOX REED */
+
+.btn {
+
+    border: none;
+    padding: 10px 20px;
+    background-color: #FD6E0A;
+    border-radius: 10px;
+    color:#FFFFFF;
+
+
+}
+
+
+/* banner-body = container */
+
+
+.banner{
+    height: calc(100vh - 80px);
+    display: flex;
+   
+    /* justify-content: center;
+    align-items: center; */
+}
+
+.banner-container {
+   display: flex;
+   /* align-items: center; */
+    flex-direction: column-reverse;
+
+   
+}
+
+
+.banner-container div{
+    width: 100%;
+}
+
+
+
+.banner-content h3 {
+
+    font-size: 15px;
+    color: #FD6E0A;
+    font-weight: bold;
+    line-height: 18px;
+    margin-bottom: 20px;
+
+
+}
+
+.banner-content h1 {
+
+    font-size: 39px;
+    font-weight: bold;
+    line-height: 50px;
+    margin-bottom: 9px;
+}
+
+.banner-content p {
+
+    font-size: 14px;
+    color: #666666;
+    margin-bottom: 13px;
+    text-align: justify;
+    margin-bottom: 10px;
+
+}
+
+
+.banner-button {
+
+    display: flex;
+  
+    gap: 3px;
+}
+
+/* outline button  */
+
+.outbtn {
+
+     border: 2px solid #FD6E0A;
+    padding: 7px 15px;
+    background-color: #FFFFFF;
+    border-radius: 8px;
+    color:#FD6E0A;
+    font-weight: bold;
+
+
+}
+
+.banner-img {
+    display: flex;
+    align-items: center;
+
+}
+
+.banner-img img {
+
+    padding: 0;
+    margin: 0 auto;
+    height: 50%;
+    width: 100%;
+    
+
+}
+
+
+
+.header-container {
+    background: url(./images/mistimukh-vertical.png), url(./images/header_bg.png); 
+    background-repeat: no-repeat;
+    background-position: left center,  right bottom;
+    height: 100vh;
+    background-size: 50px, 1100px;
+}
+
+}

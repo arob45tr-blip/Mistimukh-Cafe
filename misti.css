@@ -86,12 +86,18 @@ body {
     background-color: #FD6E0A;
     border-radius: 10px;
     color:#FFFFFF;
+    transition: .3s;
 
     
-
-
 }
 
+.btn:hover {
+    background-color: black;
+    scale: 105%;
+
+
+    
+}
 
 
 
@@ -188,6 +194,7 @@ body {
   background-color: white;
     padding: 60px;
     border-radius: 6px;
+    margin-bottom: 50px;
 
 }
 
@@ -220,7 +227,7 @@ body {
     background-origin: 1px solid #eeb18f;
     padding: 18px;
     border-radius: 8px;
-    width: 401px;
+    /* width: 401px; */
 }
 
 .logo-box {
@@ -264,39 +271,82 @@ body {
 }
 
 
+/* card-style */
+.card-head {
+     text-align: center;
+    margin-bottom: 40px;
+}
+
+.card-head h1 {
+
+    color: #666666;
+
+}
 
 
+.card-logo {
+
+    border: 1px solid #f1bb9e;
+    background-color: white;
+    border-radius: 8px;
+    width: 255px;
+
+}
+
+.card-container {
+
+    padding: 20px;
+    align-items: center;
+   
+    display: flex;
+    flex-direction: column;
+}
+
+.card  {
+    text-align: center;
+    margin-top: 25px;
+    
+}
 
 
+.card h3 {
+    margin-bottom: 10px;
+    font-size: 20px;
+    font-weight: bold;
 
+}
+
+.card p {
+
+    color: #666666;
+    font-size: 15px;
+    margin-bottom: 20px;
+}
+
+.card h4 {
+
+    color: #FD6E0A;
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.card button {
+    width: 100%;
+}
+
+.speciali-card {
+
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+}
 
 
 /* responsive media  */
 
 @media screen and (max-width: 576px) { 
 
-
-
-
-
-
 /* all body with */
-
-.container {
-
-    max-width: 90%;
-
-    width: 576px;
-   
-}
-
-/* orange color */
-
-.orange {
-
-   color: #FD6E0A;
-}
-
 
 .navbar {
 
@@ -468,7 +518,6 @@ align-items: center;
     background: url(./images/mistimukh-vertical.png), url(./images/header_bg.png); 
     background-repeat: no-repeat;
     background-position: left center,  right bottom;
-    height: 80vh;
     background-size: 50px, 800px;
 }
 
@@ -519,10 +568,10 @@ align-items: center;
     display: flex;
     gap: 10px;
     background-color: #FFF8F5;
-    background-origin: 1px solid #eeb18f;
+    border: 1px solid #eeb18f;
     padding: 10px;
     border-radius: 8px;
-    width: 251px;
+    /* width: 251px; */
   
 }
 
@@ -533,16 +582,6 @@ align-items: center;
     padding: 10px;
     border-radius: 360px;
     
-}
-
-
-.all-container {
-
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
-    align-items: center;
-
 }
 
 
@@ -566,6 +605,39 @@ align-items: center;
     color: #666666;
     font-size: 10px;
 }
+
+
+
+/* card-style */
+.card-head {
+     text-align: center;
+    margin-bottom: 30px;
+}
+
+.card-head h1 {
+
+    color: #666666;
+    font-size: 25px;
+
+}
+
+.card-logo { 
+    padding: 10px;
+}
+
+
+
+
+
+.speciali-card {
+
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+}
+
 
 
 

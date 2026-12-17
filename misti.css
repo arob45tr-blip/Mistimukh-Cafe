@@ -1,7 +1,7 @@
 
 * {
     margin: 0;
-    padding: 0 auto;
+    padding: 0 ;
     box-sizing: border-box;
 }
 
@@ -87,19 +87,24 @@ body {
     border-radius: 10px;
     color:#FFFFFF;
 
+    
+
 
 }
+
+
+
 
 
 /* banner-body = container */
 
 
 .banner{
-    /* height: calc(100vh - 80px); */
+    height: calc(100vh - 80px);
     display: flex;
     justify-content: center;
     align-items: center;
-    margin-top: 79px;
+    /* margin-top: 79px; */
 }
 
 .banner-container {
@@ -160,6 +165,7 @@ body {
     border-radius: 8px;
     color:#FD6E0A;
     font-weight: bold;
+
 
 
 }
@@ -267,7 +273,7 @@ body {
 
 /* responsive media  */
 
-@media screen and (max-width: 480px) { 
+@media screen and (max-width: 576px) { 
 
 
 
@@ -280,7 +286,7 @@ body {
 
     max-width: 90%;
 
-    width: 480px;
+    width: 576px;
    
 }
 
@@ -367,11 +373,11 @@ align-items: center;
 
 
 .banner{
-    height: calc(0);
+    height: 60vh;
     display: flex;
-   
-    /* justify-content: center;
-    align-items: center; */
+    justify-content: center;
+    align-items: center;
+    /* margin-top: 79px; */
 }
 
 .banner-container {
@@ -462,11 +468,11 @@ align-items: center;
     background: url(./images/mistimukh-vertical.png), url(./images/header_bg.png); 
     background-repeat: no-repeat;
     background-position: left center,  right bottom;
-    height: 100vh;
+    height: 80vh;
     background-size: 50px, 800px;
 }
 
-}
+
 
 /* box container style  */
 
@@ -559,5 +565,9 @@ align-items: center;
 .box{
     color: #666666;
     font-size: 10px;
+}
+
+
+
 }
 
